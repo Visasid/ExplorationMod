@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": { "model": "exploration:block/explorer_portal" },
+    "axis=z": { "model": "exploration:block/explorer_portal", "y": 90 }
+  }
+}
